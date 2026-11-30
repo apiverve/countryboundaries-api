@@ -35,7 +35,10 @@ require 'apiverve_countryboundaries'
 client = APIVerve::Countryboundaries::Client.new(api_key: "YOUR_API_KEY")
 
 # Make a request
-response = client.execute({ country: "CA" })
+response = client.execute({
+  country: "CA",
+  resolution: "low"
+})
 
 # Print the response
 puts response
@@ -46,7 +49,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ country: "CA" })
+  response = client.execute({ country: "CA", resolution: "low" })
   puts response["data"]
 rescue APIVerve::Countryboundaries::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"
