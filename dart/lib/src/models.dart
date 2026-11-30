@@ -92,7 +92,7 @@ class CountryboundariesDataFeaturesItem {
 }
 
 class CountryboundariesDataFeaturesItemGeometry {
-  List<CountryboundariesDataFeaturesItemGeometryCoordinatesItem>? coordinates;
+  List<List<List<List<num>>>>? coordinates;
   String? type;
 
   CountryboundariesDataFeaturesItemGeometry({
@@ -101,35 +101,8 @@ class CountryboundariesDataFeaturesItemGeometry {
   });
 
   factory CountryboundariesDataFeaturesItemGeometry.fromJson(Map<String, dynamic> json) => CountryboundariesDataFeaturesItemGeometry(
-      coordinates: (json['coordinates'] as List?)?.map((e) => CountryboundariesDataFeaturesItemGeometryCoordinatesItem.fromJson(e)).toList(),
+      coordinates: json['coordinates'] == null ? null : (json['coordinates'] as List).map((e0) => (e0 as List).map((e1) => (e1 as List).map((e2) => (e2 as List).map((e3) => e3 as num).toList()).toList()).toList()).toList(),
       type: json['type'],
-    );
-}
-
-class CountryboundariesDataFeaturesItemGeometryCoordinatesItem {
-  List<CountryboundariesDataFeaturesItemGeometryCoordinatesItem0Item>? 0;
-
-  CountryboundariesDataFeaturesItemGeometryCoordinatesItem({
-    this.0,
-  });
-
-  factory CountryboundariesDataFeaturesItemGeometryCoordinatesItem.fromJson(Map<String, dynamic> json) => CountryboundariesDataFeaturesItemGeometryCoordinatesItem(
-      0: (json['0'] as List?)?.map((e) => CountryboundariesDataFeaturesItemGeometryCoordinatesItem0Item.fromJson(e)).toList(),
-    );
-}
-
-class CountryboundariesDataFeaturesItemGeometryCoordinatesItem0Item {
-  num? 0;
-  num? 1;
-
-  CountryboundariesDataFeaturesItemGeometryCoordinatesItem0Item({
-    this.0,
-    this.1,
-  });
-
-  factory CountryboundariesDataFeaturesItemGeometryCoordinatesItem0Item.fromJson(Map<String, dynamic> json) => CountryboundariesDataFeaturesItemGeometryCoordinatesItem0Item(
-      0: json['0'],
-      1: json['1'],
     );
 }
 
@@ -147,12 +120,15 @@ class CountryboundariesDataFeaturesItemProperties {
 
 class CountryboundariesRequest {
   String country;
+  String? resolution;
 
   CountryboundariesRequest({
     required this.country,
+    this.resolution,
   });
 
   Map<String, dynamic> toJson() => {
       'country': country,
+      if (resolution != null) 'resolution': resolution,
     };
 }

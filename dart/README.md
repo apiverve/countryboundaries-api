@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_countryboundaries: ^1.2.6
+  apiverve_countryboundaries: ^1.2.7
 ```
 
 Then run:
@@ -34,7 +34,8 @@ void main() async {
 
   try {
     final response = await client.execute({
-      'country': 'CA'
+      'country': 'CA',
+      'resolution': 'low'
     });
 
     print('Status: ${response.status}');

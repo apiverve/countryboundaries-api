@@ -50,6 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [country] (required) - The Country 2 Letter ISO code (e.g., CA) [minLength: 2, maxLength: 2]
+/// * [resolution] - Outline detail: low (default, simplified world-scale outlines), medium (Natural Earth 1:50m) or high (Natural Earth 1:10m, including small islands). Use high for maps zoomed to a country or point-in-country tests near borders and coasts. Any other value returns 400
 class CountryboundariesClient {
   final String apiKey;
   final String baseUrl;
@@ -58,6 +59,7 @@ class CountryboundariesClient {
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
     'country': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 2),
+    'resolution': ValidationRule(type: 'string', required: false),
   };
 
   CountryboundariesClient(this.apiKey, {
