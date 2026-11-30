@@ -18,7 +18,7 @@ def call_countryboundaries_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;country&#x27;: &#x27;CA&#x27;}
+        params &#x3D; {&#x27;country&#x27;: &#x27;CA&#x27;, &#x27;resolution&#x27;: &#x27;high&#x27;}
 
         headers = {
             'x-api-key': API_KEY

@@ -31,7 +31,8 @@ The Country Boundaries API provides a simple, reliable way to integrate country 
 async function callCountryBoundariesAPI() {
     try {
         const params = new URLSearchParams({
-            country: 'CA'
+            country: 'CA',
+            resolution: 'high'
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/countryboundaries?${params}`, {
@@ -54,7 +55,7 @@ callCountryBoundariesAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/countryboundaries?country=CA" \
+curl -X GET "https://api.apiverve.com/v1/countryboundaries?country=CA&resolution=high" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 

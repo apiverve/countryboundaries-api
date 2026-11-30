@@ -15,7 +15,8 @@ async function callCountryBoundariesAPI() {
   try {
     // Query parameters
     const params &#x3D; new URLSearchParams({
-            country: &#x27;CA&#x27;
+            country: &#x27;CA&#x27;,
+            resolution: &#x27;high&#x27;
         });
 
     const response = await fetch(`${API_URL}?${params}`, {

@@ -33,6 +33,18 @@ paths:
           required: true
           description: The Country 2 Letter ISO code (e.g., CA)
           example: CA
+        - name: resolution
+          in: query
+          schema:
+            type: string
+          required: false
+          description: >-
+            Outline detail: low (default, simplified world-scale outlines),
+            medium (Natural Earth 1:50m) or high (Natural Earth 1:10m, including
+            small islands). Use high for maps zoomed to a country or
+            point-in-country tests near borders and coasts. Any other value
+            returns 400
+          example: high
       responses:
         '200':
           description: Successful Response
