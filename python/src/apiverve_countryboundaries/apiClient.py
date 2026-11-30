@@ -24,7 +24,8 @@ class ValidationError(CountryboundariesAPIClientError):
 class CountryboundariesAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "country": {"type": "string", "required": True, "minLength": 2, "maxLength": 2}
+        "country": {"type": "string", "required": True, "minLength": 2, "maxLength": 2},
+        "resolution": {"type": "string", "required": False, "default": "low"}
     }
 
     # Format validation patterns

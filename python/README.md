@@ -43,7 +43,10 @@ from apiverve_countryboundaries.apiClient import CountryboundariesAPIClient
 # Initialize the client with your APIVerve API key
 api = CountryboundariesAPIClient("[YOUR_API_KEY]")
 
-query = { "country": "CA" }
+query = {
+    "country": "CA",
+    "resolution": "low"
+}
 
 try:
     # Make the API call
@@ -81,7 +84,10 @@ Using the API client, you can perform requests to the API.
 ###### Define Query
 
 ```python
-query = { "country": "CA" }
+query = {
+    "country": "CA",
+    "resolution": "low"
+}
 ```
 
 ###### Simple Request
@@ -4003,7 +4009,10 @@ from apiverve_countryboundaries.apiClient import CountryboundariesAPIClient, Cou
 
 api = CountryboundariesAPIClient("[YOUR_API_KEY]")
 
-query = { "country": "CA" }
+query = {
+    "country": "CA",
+    "resolution": "low"
+}
 
 try:
     result = api.execute(query)
@@ -4024,7 +4033,10 @@ from apiverve_countryboundaries.apiClient import CountryboundariesAPIClient, Cou
 
 api = CountryboundariesAPIClient("[YOUR_API_KEY]")
 
-query = { "country": "CA" }
+query = {
+    "country": "CA",
+    "resolution": "low"
+}
 
 try:
     result = api.execute(query)
@@ -4058,7 +4070,10 @@ The client supports the context manager protocol for automatic resource cleanup:
 ```python
 from apiverve_countryboundaries.apiClient import CountryboundariesAPIClient, CountryboundariesAPIClientError
 
-query = { "country": "CA" }
+query = {
+    "country": "CA",
+    "resolution": "low"
+}
 
 # Using context manager ensures proper cleanup
 with CountryboundariesAPIClient("[YOUR_API_KEY]") as api:
@@ -4084,7 +4099,10 @@ from apiverve_countryboundaries.apiClient import CountryboundariesAPIClient
 # Enable debug mode
 api = CountryboundariesAPIClient("[YOUR_API_KEY]", debug=True)
 
-query = { "country": "CA" }
+query = {
+    "country": "CA",
+    "resolution": "low"
+}
 
 # Debug information will be printed to console
 result = api.execute(query)
@@ -4099,7 +4117,10 @@ from apiverve_countryboundaries.apiClient import CountryboundariesAPIClient
 
 api = CountryboundariesAPIClient("[YOUR_API_KEY]")
 
-query = { "country": "CA" }
+query = {
+    "country": "CA",
+    "resolution": "low"
+}
 
 try:
     result = api.execute(query)
