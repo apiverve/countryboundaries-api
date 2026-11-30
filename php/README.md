@@ -27,7 +27,10 @@ use APIVerve\Countryboundaries\Client;
 $client = new Client('YOUR_API_KEY');
 
 // Make a request
-$response = $client->execute(['country' => 'CA']);
+$response = $client->execute([
+    'country' => 'CA',
+    'resolution' => 'low'
+]);
 
 // Print the response
 print_r($response);
@@ -42,7 +45,7 @@ use APIVerve\Countryboundaries\Exceptions\APIException;
 use APIVerve\Countryboundaries\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['country' => 'CA']);
+    $response = $client->execute(['country' => 'CA', 'resolution' => 'low']);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());

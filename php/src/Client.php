@@ -15,7 +15,7 @@ use APIVerve\Countryboundaries\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['country' => 'CA']);
+ * $response = $client->execute(['country' => 'CA', 'resolution' => 'low']);
  * print_r($response);
  * ```
  *
@@ -34,7 +34,8 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'country' => ['type' => 'string', 'required' => true, 'minLength' => 2, 'maxLength' => 2]
+        'country' => ['type' => 'string', 'required' => true, 'minLength' => 2, 'maxLength' => 2],
+        'resolution' => ['type' => 'string', 'required' => false]
     ];
 
     /**
