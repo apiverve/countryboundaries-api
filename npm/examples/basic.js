@@ -15,7 +15,8 @@ const api = new countryboundariesAPI({
 
 // Example query
 var query = {
-  country: "CA"
+  country: "CA",
+  resolution: "low"
 };
 
 // Make the API request using callback
