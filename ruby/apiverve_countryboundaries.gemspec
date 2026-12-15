@@ -2,12 +2,12 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "apiverve_countryboundaries"
-  spec.version       = "1.2.7"
+  spec.version       = "1.2.8"
   spec.authors       = ["APIVerve"]
   spec.email         = ["hello@apiverve.com"]
 
   spec.summary       = "Country Boundaries API - Ruby Client"
-  spec.description   = "Country Boundaries retrieves GeoJSON border outlines for any country by its two-letter ISO code. Each response includes the country name, geometry type, and boundary coordinate pairs ready for mapping layers."
+  spec.description   = "Country Boundaries retrieves GeoJSON border outlines for any country by its ISO code (two- or three-letter) or English name. Each response includes the country name, geometry type, and boundary coordinate pairs ready for mapping layers."
   spec.homepage      = "https://apiverve.com/marketplace/countryboundaries?utm_source=ruby&utm_medium=referral&utm_content=homepage"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 2.7.0"
