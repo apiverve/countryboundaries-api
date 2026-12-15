@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-countryboundaries"
-version = "1.2.7"
+version = "1.2.8"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Country Boundaries retrieves GeoJSON border outlines for any country by its two-letter ISO code. Each response includes the country name, geometry type, and boundary coordinate pairs ready for mapping layers."
+description = "Country Boundaries retrieves GeoJSON border outlines for any country by its ISO code (two- or three-letter) or English name. Each response includes the country name, geometry type, and boundary coordinate pairs ready for mapping layers."
 keywords = ["country boundaries api", "country geojson coordinates", "country border polygon", "get country borders", "country shape coordinates"]
 readme = "README.md"
 requires-python = ">=3.9"
