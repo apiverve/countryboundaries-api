@@ -108,13 +108,16 @@ class CountryboundariesDataFeaturesItemGeometry {
 
 class CountryboundariesDataFeaturesItemProperties {
   String? name;
+  String? resolution;
 
   CountryboundariesDataFeaturesItemProperties({
     this.name,
+    this.resolution,
   });
 
   factory CountryboundariesDataFeaturesItemProperties.fromJson(Map<String, dynamic> json) => CountryboundariesDataFeaturesItemProperties(
       name: json['name'],
+      resolution: json['resolution'],
     );
 }
 

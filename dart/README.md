@@ -1,6 +1,6 @@
 # Country Boundaries API - Dart/Flutter Client
 
-Country Boundaries retrieves GeoJSON border outlines for any country by its two-letter ISO code. Each response includes the country name, geometry type, and boundary coordinate pairs ready for mapping layers.
+Country Boundaries retrieves GeoJSON border outlines for any country by its ISO code (two- or three-letter) or English name. Each response includes the country name, geometry type, and boundary coordinate pairs ready for mapping layers.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_countryboundaries.svg)](https://pub.dev/packages/apiverve_countryboundaries)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_countryboundaries: ^1.2.7
+  apiverve_countryboundaries: ^1.2.8
 ```
 
 Then run:
@@ -3932,7 +3932,8 @@ void main() async {
         },
         "id": "CA",
         "properties": {
-          "name": "Canada"
+          "name": "Canada",
+          "resolution": "low"
         },
         "type": "Feature"
       }
