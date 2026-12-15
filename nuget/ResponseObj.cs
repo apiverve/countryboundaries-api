@@ -67,6 +67,9 @@ namespace APIVerve.API.CountryBoundaries
     {
         [JsonProperty("name")]
         public string Name { get; set; }
+
+        [JsonProperty("resolution")]
+        public string Resolution { get; set; }
     }
 
     public partial class Premium
