@@ -1,6 +1,6 @@
 # Country Boundaries API
 
-Country Boundaries retrieves GeoJSON border outlines for any country by its two-letter ISO code. Each response includes the country name, geometry type, and boundary coordinate pairs ready for mapping layers.
+Country Boundaries retrieves GeoJSON border outlines for any country by its ISO code (two- or three-letter) or English name. Each response includes the country name, geometry type, and boundary coordinate pairs ready for mapping layers.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/countryboundaries.svg)](https://www.npmjs.com/package/@apiverve/countryboundaries)
 
@@ -4001,7 +4001,8 @@ async function makeRequest() {
         },
         "id": "CA",
         "properties": {
-          "name": "Canada"
+          "name": "Canada",
+          "resolution": "low"
         },
         "type": "Feature"
       }

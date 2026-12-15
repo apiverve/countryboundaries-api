@@ -42,7 +42,8 @@ declare module '@apiverve/countryboundaries' {
   }
   
   interface Properties {
-      name: null | string;
+      name:       null | string;
+      resolution: null | string;
   }
 
   export default class countryboundariesWrapper {
