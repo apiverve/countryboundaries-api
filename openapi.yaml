@@ -3,8 +3,9 @@ info:
   title: Country Boundaries
   description: >-
     Country Boundaries retrieves GeoJSON border outlines for any country by its
-    two-letter ISO code. Each response includes the country name, geometry type,
-    and boundary coordinate pairs ready for mapping layers.
+    ISO code (two- or three-letter) or English name. Each response includes the
+    country name, geometry type, and boundary coordinate pairs ready for mapping
+    layers.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -31,7 +32,9 @@ paths:
           schema:
             type: string
           required: true
-          description: The Country 2 Letter ISO code (e.g., CA)
+          description: >-
+            The country: a two-letter ISO code (e.g., CA), a three-letter code
+            (CAN), UK, or an English name (Canada)
           example: CA
         - name: resolution
           in: query
@@ -1967,6 +1970,7 @@ paths:
                       id: CA
                       properties:
                         name: Canada
+                        resolution: low
                       type: Feature
                   type: FeatureCollection
         '401':
